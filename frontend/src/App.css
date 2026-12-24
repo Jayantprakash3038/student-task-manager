@@ -71,6 +71,46 @@ button:hover {
   gap: 15px;
 }
 
+/* Task summary */
+.task-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.summary-card {
+  flex: 1 1 150px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 10px #00000010;
+}
+
+.summary-card.pending {
+  border-top: 4px solid #f59e0b;
+}
+
+.summary-card.completed {
+  border-top: 4px solid #16a34a;
+}
+
+.summary-value {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.summary-label {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  color: #64748b;
+}
+
 .task-card {
   background: white;
   padding: 20px;

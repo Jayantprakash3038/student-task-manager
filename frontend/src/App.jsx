@@ -11,6 +11,11 @@ function App() {
   const [editingId, setEditingId] = useState(null);
   const [error, setError] = useState("");
 
+  // Compute task counts for the summary
+  const totalTasks = tasks.length;
+  const completedTasks = tasks.filter((task) => task.status === "Completed").length;
+  const pendingTasks = totalTasks - completedTasks;
+
   // Fetch all tasks
   async function fetchTasks() {
     try {
@@ -174,6 +179,23 @@ function App() {
           </button>
         )}
       </form>
+
+      <div className="task-summary">
+        <div className="summary-card">
+          <span className="summary-value">{totalTasks}</span>
+          <span className="summary-label">Total</span>
+        </div>
+
+        <div className="summary-card pending">
+          <span className="summary-value">{pendingTasks}</span>
+          <span className="summary-label">Pending</span>
+        </div>
+
+        <div className="summary-card completed">
+          <span className="summary-value">{completedTasks}</span>
+          <span className="summary-label">Completed</span>
+        </div>
+      </div>
 
       <h2>My Tasks ({tasks.length})</h2>
 

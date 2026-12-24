@@ -3,6 +3,12 @@
 A full-stack web application that helps students manage
 their assignments and daily tasks.
 
+## Project Demo
+
+Watch the application demonstration:
+
+[Watch Demo Video](./demo/project-demo.webm)
+
 ## Features
 
 - Add new tasks
@@ -88,9 +94,22 @@ npm test
 The test suite covers CRUD operations, input validation
 and task-not-found error handling.
 
-## Code0 Usage
+### Test Results
 
-Documentation pending actual Code0 usage.
+| Test Case | Result |
+|---|---|
+| Create a new task | PASS |
+| Get all tasks | PASS |
+| Update task | PASS |
+| Mark task as completed | PASS |
+| Reject empty title | PASS |
+| Delete task | PASS |
+| Return 404 for deleted task | PASS |
+
+- Test Suites: 1/1 passed
+- Total Tests: 7/7 passed
+- Test Success Rate: 100%
+- Execution Time: 1.542 seconds
 
 ## Author
 
